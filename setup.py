@@ -15,7 +15,7 @@ def readme():
 
 
 configuration = {
-    "name": "umap-learn",
+    "name": "umap-learn-no-tf",
     "version": "0.5.7",
     "description": "Uniform Manifold Approximation and Projection",
     "long_description": readme(),
